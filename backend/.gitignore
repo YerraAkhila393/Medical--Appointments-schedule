@@ -1,0 +1,11 @@
+# Virtual env
+venv/
+env/
+.venv/
+
+# FastAPI
+__pycache__/
+*.pyc
+
+# Secrets
+.env
